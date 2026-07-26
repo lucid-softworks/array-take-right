@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/array-take-right",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Take a number of items from the end of an array.",
   "keywords": [
     "array",
